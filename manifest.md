@@ -79,3 +79,5 @@ Format: YYYY-MM-DD | created|updated|removed | <path> | <what changed or why>
 - 2026-07-15 | created | _posts/2026-07-15-own-your-llm-stack.md | published: 'Own your LLM stack' — token-shock/Karp opening, harness>spend, 3-layer stack tour
 - 2026-07-15 | updated | manifest.md | published post, fixed missing ~/.gitconfig-local (SSH bypass via ~/.gitconfig-personal-ssh) that was blocking pushes on this machine
 - 2026-10-05 | created | drafts/anthropic-certifications-guideline.md | Phase 0 guideline — pre-filled A+B hybrid angle (cert teardown + practice-exam market), 5 [CONFIRM] items open pending interview
+- 2026-10-19 | created | drafts/anthropic-certifications.md | working copy of cert post draft (synced from blackglass note 'Anthropic Cert post draft 2026-10-19.md')
+- 2026-10-19 | created | _posts/2026-10-19-what-the-claude-certifications-actually-test.md | published: 'What the Claude certifications actually test' — 4 certs in 4 weeks, partner-gate, study path, anti-hype thesis; deslop pipeline run (score 0.57, 9 flags fixed)
