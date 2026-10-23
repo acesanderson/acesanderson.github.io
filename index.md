@@ -4,7 +4,7 @@ layout: default
 
 # Aces Anderson
 
-I build LLM pipelines, vector databases, and custom orchestration frameworks.
+I work in online education and technology.
 
 ## Recent Posts
 <ul>
