@@ -4,7 +4,7 @@ layout: default
 
 # Aces Anderson
 
-I work in online education and technology.
+I work in online education and technology. Fifteen years in online learning, three years deep in LLM tooling.
 
 ## Recent Posts
 <ul>
