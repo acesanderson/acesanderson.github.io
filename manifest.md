@@ -78,6 +78,13 @@ Format: YYYY-MM-DD | created|updated|removed | <path> | <what changed or why>
 - 2026-07-15 | created | drafts/llm-stack-2026-v0.md | Phase 2 first draft, 1300w pattern post, followed guideline+research+profiles; deslop-scored and hand-revised for AI-isms
 - 2026-07-15 | created | _posts/2026-07-15-own-your-llm-stack.md | published: 'Own your LLM stack' — token-shock/Karp opening, harness>spend, 3-layer stack tour
 - 2026-07-15 | updated | manifest.md | published post, fixed missing ~/.gitconfig-local (SSH bypass via ~/.gitconfig-personal-ssh) that was blocking pushes on this machine
+<<<<<<< Updated upstream
 - 2026-10-05 | created | drafts/anthropic-certifications-guideline.md | Phase 0 guideline — pre-filled A+B hybrid angle (cert teardown + practice-exam market), 5 [CONFIRM] items open pending interview
 - 2026-10-19 | created | drafts/anthropic-certifications.md | working copy of cert post draft (synced from blackglass note 'Anthropic Cert post draft 2026-10-19.md')
 - 2026-10-19 | created | _posts/2026-10-19-what-the-claude-certifications-actually-test.md | published: 'What the Claude certifications actually test' — 4 certs in 4 weeks, partner-gate, study path, anti-hype thesis; deslop pipeline run (score 0.57, 9 flags fixed)
+||||||| Stash base
+=======
+- 2026-12-08 | updated | vault:Blog post - local inference.md | added 15 terse ==review comments==: hardware mismatch (Caruana 4090 vs alphablue 5090), fact fixes (whisper/kokoro reversed, parity claim unsourced, ollama nuance), ADD/CUT scoping (VRAM desk, Marlin OOM story, router split; config-as-repo cut to follow-up), link blockers (no public repo, diagram unbuilt)
+>>>>>>> Stashed changes
+- 2026-12-16 | created | activity.html | public development-activity record — gitea commit metadata (10.6k commits, heatmap, repo table); standalone shareable page for hirers
+- 2026-12-16 | created | resume/index.html | resume page — reviewer-question-first structure: engineering projects, ETS assessment history, honest 2-year Python framing, links activity record
