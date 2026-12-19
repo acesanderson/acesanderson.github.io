@@ -86,3 +86,4 @@ Format: YYYY-MM-DD | created|updated|removed | <path> | <what changed or why>
 - 2026-12-16 | created | resume/index.html | resume page — reviewer-question-first structure: engineering projects, ETS assessment history, honest 2-year Python framing, links activity record
 - 2026-12-16 | fixed | manifest.md | resolved leftover autostash conflict markers from resume-page commit; Dec-8 vault entry retained
 - 2026-12-16 | updated | resume/index.html | added Maven AI Evals for Engineers & PMs (Parlance Labs) to certifications
+- 2026-12-19 | created | drafts/publish-gateway-smoke-2026-12-19.md | publish verb
