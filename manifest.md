@@ -87,3 +87,4 @@ Format: YYYY-MM-DD | created|updated|removed | <path> | <what changed or why>
 - 2026-12-16 | fixed | manifest.md | resolved leftover autostash conflict markers from resume-page commit; Dec-8 vault entry retained
 - 2026-12-16 | updated | resume/index.html | added Maven AI Evals for Engineers & PMs (Parlance Labs) to certifications
 - 2026-12-19 | created | drafts/publish-gateway-smoke-2026-12-19.md | publish verb
+- 2026-12-17 | created | privacy.md | Privacy policy page for Google OAuth production publish (external app requires homepage + privacy URL)
